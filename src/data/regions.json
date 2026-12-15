@@ -67,7 +67,7 @@
         "requires": "|Salvation's Edge Key| AND |Cleared Raid:3| AND ((|Wolfsbane| OR |Praxic Blade|) AND (|Gjallarhorn| OR |@Weapons - Rocket Launcher|))"
     },
     "Crota's End": {
-        "requires": "|Crota's End Key| AND |Cleared Raid:3| AND (|Banner of War| AND |Strand Unlock| AND |Titan Unlock| AND |The Navigator| AND |Grapple Grenade| AND |Peacekeepers| AND |Pulse Grenade| AND |Touch of Thunder| AND |SMG / Balanced (900RPM)| AND |@Weapons - Sword|)",
+        "requires": "|Crota's End Key| AND |Cleared Raid:3| AND (|Banner of War| AND |Strand Unlock| AND |Titan Unlock| AND |The Navigator| AND |Grapple Grenade| AND |@Weapons - Sword|)",
         "starting": true
     },
     "Root of Nightmares": {
@@ -91,7 +91,7 @@
         "requires": "|Garden of Salvation Key| AND ((|Leviathan's Breath| OR |@Weapons - Linear Fusion Rifle|) AND |@Roam Weapons| AND (|Warlock Unlock| OR |Titan Unlock|))"
     },
     "Last Wish": {
-        "requires": "|Last Wish Key| AND ((|Thunderlord| AND |Storm's Keep| AND |Titan Unlock| AND |Arc Unlock| AND |Stoicism| AND ((|Prismatic Unlock| AND |Facet of Ruin|) OR (|Stasis Unlock| AND |Whisper of Fissures|))) OR (|Thunderlord| AND |Warlock Unlock| AND |Void Unlock| AND |Magnetic Grenade| AND |Contraverse Hold| AND |Chaos Accelerant| AND |Echo of Undermining|))"
+        "requires": "|Last Wish Key| AND ((|Thunderlord| AND |Storm's Keep| AND |Titan Unlock| AND |Arc Unlock| AND |Stoicism| AND |Prismatic Unlock| AND ((|Prismatic Unlock| AND |Facet of Ruin|) OR (|Stasis Unlock| AND |Whisper of Fissures|))))"
     },
     "Dungeon": {
         "connects_to": [

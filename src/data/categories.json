@@ -85,6 +85,24 @@
         ],
         "hidden": true
     },
+    "Turncoat": {
+        "yaml_option": [
+            "enable_turncoat"
+        ],
+        "hidden": true
+    },
+    "Cull's Shadow": {
+        "yaml_option": [
+            "enable_cull_shadow"
+        ],
+        "hidden": true
+    },
+    "Fafnir": {
+        "yaml_option": [
+            "enable_fafnir"
+        ],
+        "hidden": true
+    },
     "Choir of One": {
         "yaml_option": [
             "enable_choir_of_one"

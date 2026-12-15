@@ -2676,7 +2676,7 @@
             "name": "Abeyant Leap",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
@@ -2690,7 +2690,7 @@
             "name": "Actium War Rig",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank B"
             ]
         },
         {
@@ -2718,57 +2718,56 @@
             "name": "An Insurmountable Skullfort",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Antaeus Wards",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Apotheosis Veil",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Arbor Warden",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Armamentarium",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Ashen Wake",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Assassin's Cowl",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
-            ],
-            "useful": true
+                "Exotic Armors - Rank C"
+            ]
         },
         {
             "name": "Astrocyte Verse",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank D"
             ]
         },
         {
@@ -2782,7 +2781,7 @@
             "name": "Balance of Power",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank F"
             ]
         },
         {
@@ -2803,28 +2802,28 @@
             "name": "Blight Ranger",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Boots of the Assembler",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank S"
             ]
         },
         {
             "name": "Briarbinds",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Cadmus Ridge Lancecap",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank D"
             ]
         },
         {
@@ -2838,7 +2837,7 @@
             "name": "Celestial Nighthawk",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
+                "Exotic Armors - Rank A"
             ],
             "useful": true
         },
@@ -2846,9 +2845,8 @@
             "name": "Cenotaph Mask",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
-            ],
-            "useful": true
+                "Exotic Armors - Rank C"
+            ]
         },
         {
             "name": "Chromatic Fire",
@@ -2868,17 +2866,15 @@
             "name": "Claws of Ahamkara",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Contraverse Hold",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
-            ],
-            "useful": true,
-            "progression": true
+                "Exotic Armors - Rank B"
+            ]
         },
         {
             "name": "Crest of Alpha Lupi",
@@ -2907,50 +2903,49 @@
             "name": "Cyrtarachne's Facade",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Dawn Chorus",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Deimosuffusion",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Doom Fang Pauldron",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Dunemarchers",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
-            ],
-            "useful": true
+                "Exotic Armors - Rank F"
+            ]
         },
         {
             "name": "Eternal Warrior",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Eunoia",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
@@ -2971,36 +2966,35 @@
             "name": "Felwinter's Helm",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
-            ],
-            "useful": true
+                "Exotic Armors - Rank B"
+            ]
         },
         {
             "name": "Foetracer",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Fortune's Favor",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank S"
             ]
         },
         {
             "name": "Fr0st-EE5",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Gemini Jester",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank F"
             ]
         },
         {
@@ -3014,19 +3008,11 @@
             "name": "Getaway Artist",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
-            ],
-            "useful": true
-        },
-        {
-            "name": "Gifted Conviction",
-            "category": [
-                "Exotic Armors",
                 "Exotic Armors - Rank B"
             ]
         },
         {
-            "name": "Graviton Forfeit",
+            "name": "Gifted Conviction",
             "category": [
                 "Exotic Armors",
                 "Exotic Armors - Rank A"
@@ -3034,68 +3020,73 @@
             "useful": true
         },
         {
+            "name": "Graviton Forfeit",
+            "category": [
+                "Exotic Armors",
+                "Exotic Armors - Rank B"
+            ]
+        },
+        {
             "name": "Gwisin Vest",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Gyrfalcon's Hauberk",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
-            ],
-            "useful": true
+                "Exotic Armors - Rank D"
+            ]
         },
         {
             "name": "Hallowfire Heart",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Hazardous Propulsion",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Heart of Inmost Light",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
-            ],
-            "useful": true
+                "Exotic Armors - Rank C"
+            ]
         },
         {
             "name": "Helm of Saint-14",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Hoarfrost-Z",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Icefall Mantle",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Karnstein Armlets",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
+                "Exotic Armors - Rank B"
             ],
             "useful": true
         },
@@ -3103,36 +3094,35 @@
             "name": "Khepri's Horn",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Khepri's Sting",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Knucklehead Radar",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Liar's Handshake",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
-            ],
-            "useful": true
+                "Exotic Armors - Rank C"
+            ]
         },
         {
             "name": "Lion Rampant",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ],
             "useful": true
         },
@@ -3148,29 +3138,28 @@
             "name": "Lucky Pants",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
-            ],
-            "useful": true
+                "Exotic Armors - Rank C"
+            ]
         },
         {
             "name": "Lucky Raspberry",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Lunafaction Boots",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Mantle of Battle Harmony",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank C"
             ]
         },
         {
@@ -3185,114 +3174,113 @@
             "name": "Mask of Fealty",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
-            ]
+                "Exotic Armors - Rank A"
+            ],
+            "useful": true
         },
         {
             "name": "Mask of the Quiet One",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Mataiodoxía",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Mechaneer's Tricksleeves",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Melas Panoplia",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
-            ],
-            "useful": true
+                "Exotic Armors - Rank F"
+            ]
         },
         {
             "name": "Mk. 44 Stand Asides",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Moirai",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Mothkeeper's Wraps",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Necrotic Grip",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Nezarec's Sin",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "No Backup Plans",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Nothing Manacles",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Oathkeeper",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Omnioculus",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
-            ],
-            "useful": true
+                "Exotic Armors - Rank D"
+            ]
         },
         {
             "name": "One-Eyed Mask",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Ophidian Aspect",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank F"
             ]
         },
         {
@@ -3306,7 +3294,7 @@
             "name": "Orpheus Rig",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
+                "Exotic Armors - Rank B"
             ],
             "useful": true
         },
@@ -3314,17 +3302,15 @@
             "name": "Osmiomancy Gloves",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Peacekeepers",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
-            ],
-            "useful": true,
-            "progression": true
+                "Exotic Armors - Rank C"
+            ]
         },
         {
             "name": "Peregrine Greaves",
@@ -3337,7 +3323,7 @@
             "name": "Phoenix Cradle",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
@@ -3351,14 +3337,14 @@
             "name": "Point-Contact Cannon Brace",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank B"
             ]
         },
         {
             "name": "Praxic Vestment",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
@@ -3379,44 +3365,45 @@
             "name": "Pyrogale Gauntlets",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
-            ],
-            "useful": true
+                "Exotic Armors - Rank D"
+            ]
         },
         {
             "name": "Radiant Dance Machines",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
-            ]
+                "Exotic Armors - Rank A"
+            ],
+            "useful": true
         },
         {
             "name": "Raiden Flux",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Raiju's Harness",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Rain of Fire",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Relativism",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
-            ]
+                "Exotic Armors - Rank A"
+            ],
+            "useful": true
         },
         {
             "name": "Renewal Grasps",
@@ -3445,7 +3432,7 @@
             "name": "Sealed Ahamkara Grasps",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank C"
             ]
         },
         {
@@ -3466,35 +3453,36 @@
             "name": "Severance Enclosure",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Shards of Galanor",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank S"
             ]
         },
         {
             "name": "Shinobu's Vow",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
-            ]
+                "Exotic Armors - Rank A"
+            ],
+            "useful": true
         },
         {
             "name": "Skull of Dire Ahamkara",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Solipsism",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
+                "Exotic Armors - Rank B"
             ],
             "useful": true
         },
@@ -3502,22 +3490,22 @@
             "name": "Speaker's Sight",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
-            ],
-            "useful": true
+                "Exotic Armors - Rank C"
+            ]
         },
         {
             "name": "Speedloader Slacks",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
-            ]
+                "Exotic Armors - Rank A"
+            ],
+            "useful": true
         },
         {
             "name": "St0mp-EE5",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
+                "Exotic Armors - Rank C"
             ],
             "useful": true
         },
@@ -3525,7 +3513,7 @@
             "name": "Star-Eater Scales",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
+                "Exotic Armors - Rank B"
             ],
             "useful": true
         },
@@ -3533,30 +3521,29 @@
             "name": "Starfire Protocol",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Stoicism",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
+                "Exotic Armors - Rank B"
             ],
-            "useful": true,
             "progression": true
         },
         {
             "name": "Stormdancer's Brace",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Stronghold",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
+                "Exotic Armors - Rank B"
             ],
             "useful": true
         },
@@ -3564,25 +3551,23 @@
             "name": "Sunbracers",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
+                "Exotic Armors - Rank C"
             ],
-            "useful": true,
             "progression": true
         },
         {
             "name": "Swarmers",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank F"
             ]
         },
         {
             "name": "Synthoceps",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
+                "Exotic Armors - Rank A"
             ],
-            "useful": true,
             "progression": true
         },
         {
@@ -3596,21 +3581,21 @@
             "name": "The Dragon's Shadow",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "The Path of Burning Steps",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "The Sixth Coyote",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank D"
+                "Exotic Armors - Rank C"
             ]
         },
         {
@@ -3624,7 +3609,7 @@
             "name": "Transversive Steps",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank A"
+                "Exotic Armors - Rank D"
             ],
             "useful": true
         },
@@ -3632,7 +3617,7 @@
             "name": "Triton Vice",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
@@ -3646,7 +3631,7 @@
             "name": "Verity's Brow",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
+                "Exotic Armors - Rank A"
             ],
             "useful": true
         },
@@ -3654,35 +3639,36 @@
             "name": "Vesper of Radius",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Wings of Sacred Dawn",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank E"
+                "Exotic Armors - Rank D"
             ]
         },
         {
             "name": "Winter's Guile",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank C"
-            ]
+                "Exotic Armors - Rank A"
+            ],
+            "useful": true
         },
         {
             "name": "Wishful Ignorance",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank B"
+                "Exotic Armors - Rank C"
             ]
         },
         {
             "name": "Wormgod Caress",
             "category": [
                 "Exotic Armors",
-                "Exotic Armors - Rank S"
+                "Exotic Armors - Rank A"
             ],
             "useful": true
         },
@@ -3713,6 +3699,18 @@
             "progression": true
         },
         {
+            "name": "Fafnir",
+            "category": [
+                "Fafnir",
+                "Weapons - Linear Fusion Rifle",
+                "Power Weapons",
+                "Support Weapons",
+                "Exotic Weapons",
+                "Exotic Weapons - Rank B"
+            ],
+            "progression": true
+        },
+        {
             "name": "Choir of One",
             "category": [
                 "Choir of One",
@@ -3732,7 +3730,7 @@
                 "Power Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank A"
+                "Exotic Weapons - Rank B"
             ],
             "progression": true
         },
@@ -3770,9 +3768,8 @@
                 "Power Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank B"
-            ],
-            "progression": true
+                "Exotic Weapons - Rank D"
+            ]
         },
         {
             "name": "Gjallarhorn",
@@ -3782,7 +3779,19 @@
                 "Power Weapons",
                 "Support Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank B"
+                "Exotic Weapons - Rank A"
+            ],
+            "progression": true
+        },
+        {
+            "name": "Turncoat",
+            "category": [
+                "Turncoat",
+                "Weapons - Hand Cannon",
+                "Energy Weapons",
+                "Support Weapons",
+                "Exotic Weapons",
+                "Exotic Weapons - Rank C"
             ],
             "progression": true
         },
@@ -3807,9 +3816,8 @@
                 "Kinetic Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank B"
-            ],
-            "progression": true
+                "Exotic Weapons - Rank D"
+            ]
         },
         {
             "_comment": "TODO: movement option",
@@ -3831,7 +3839,7 @@
                 "Energy Weapons",
                 "Support Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank C"
+                "Exotic Weapons - Rank B"
             ],
             "progression": true
         },
@@ -3843,9 +3851,8 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank C"
-            ],
-            "progression": true
+                "Exotic Weapons - Rank D"
+            ]
         },
         {
             "name": "Legend of Acrius",
@@ -3855,9 +3862,8 @@
                 "Power Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank C"
-            ],
-            "progression": true
+                "Exotic Weapons - Rank D"
+            ]
         },
         {
             "name": "Lord of Wolves",
@@ -3867,9 +3873,8 @@
                 "Energy Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank C"
-            ],
-            "progression": true
+                "Exotic Weapons - Rank E"
+            ]
         },
         {
             "name": "Trinity Ghoul",
@@ -3879,9 +3884,8 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank C"
-            ],
-            "progression": true
+                "Exotic Weapons - Rank D"
+            ]
         },
         {
             "name": "Whirling Ovation",
@@ -3891,9 +3895,8 @@
                 "Power Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank C"
-            ],
-            "progression": true
+                "Exotic Weapons - Rank D"
+            ]
         },
         {
             "name": "Wolfsbane",
@@ -3915,9 +3918,8 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank C"
-            ],
-            "progression": true
+                "Exotic Weapons - Rank E"
+            ]
         },
         {
             "name": "Ager's Scepter",
@@ -3938,8 +3940,9 @@
                 "Power Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
-            ]
+                "Exotic Weapons - Rank C"
+            ],
+            "progression": true
         },
         {
             "name": "Bad Juju",
@@ -3949,7 +3952,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -3982,7 +3985,7 @@
                 "Energy Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -3993,7 +3996,7 @@
                 "Kinetic Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -4015,8 +4018,9 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
-            ]
+                "Exotic Weapons - Rank A"
+            ],
+            "progression": true
         },
         {
             "name": "Edge of Action",
@@ -4036,7 +4040,7 @@
                 "Energy Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -4058,7 +4062,7 @@
                 "Power Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -4067,11 +4071,11 @@
                 "Hierarchy of Needs",
                 "Weapons - Bow",
                 "Energy Weapons",
-                "Roam Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
-            ]
+                "Exotic Weapons - Rank A"
+            ],
+            "progression": true
         },
         {
             "name": "Ice Breaker",
@@ -4091,7 +4095,7 @@
                 "Kinetic Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank B"
             ],
             "progression": true
         },
@@ -4114,7 +4118,7 @@
                 "Kinetic Weapons",
                 "Support Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -4125,7 +4129,7 @@
                 "Kinetic Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -4137,7 +4141,7 @@
                 "Roam Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4159,8 +4163,9 @@
                 "Roam Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
-            ]
+                "Exotic Weapons - Rank C"
+            ],
+            "progression": true
         },
         {
             "name": "The Fourth Horseman",
@@ -4182,7 +4187,7 @@
                 "Roam Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank D"
+                "Exotic Weapons - Rank E"
             ],
             "progression": true
         },
@@ -4204,7 +4209,7 @@
                 "Kinetic Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank D"
             ]
         },
         {
@@ -4237,7 +4242,7 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank D"
             ]
         },
         {
@@ -4258,7 +4263,18 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank D"
+            ]
+        },
+        {
+            "name": "Cull's Shadow",
+            "category": [
+                "Cull's Shadow",
+                "Weapons - Fusion Rifle",
+                "Kinetic Weapons",
+                "Roam Weapons",
+                "Exotic Weapons",
+                "Exotic Weapons - Rank D"
             ]
         },
         {
@@ -4270,7 +4286,7 @@
                 "Roam Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank D"
             ]
         },
         {
@@ -4337,7 +4353,7 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4359,8 +4375,9 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
-            ]
+                "Exotic Weapons - Rank C"
+            ],
+            "progression": true
         },
         {
             "name": "Le Monarque",
@@ -4381,7 +4398,7 @@
                 "Power Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank A"
             ],
             "progression": true
         },
@@ -4393,7 +4410,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4404,8 +4421,9 @@
                 "Energy Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
-            ]
+                "Exotic Weapons - Rank B"
+            ],
+            "progression": true
         },
         {
             "name": "Microcosm",
@@ -4437,7 +4455,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank D"
             ]
         },
         {
@@ -4449,7 +4467,7 @@
                 "Roam Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank D"
             ]
         },
         {
@@ -4482,7 +4500,7 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank D"
             ]
         },
         {
@@ -4493,7 +4511,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4526,7 +4544,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4605,7 +4623,7 @@
                 "Power Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank D"
             ]
         },
         {
@@ -4616,7 +4634,7 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4660,7 +4678,7 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4671,7 +4689,7 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4682,7 +4700,7 @@
                 "Kinetic Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4704,7 +4722,7 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank D"
             ]
         },
         {
@@ -4726,7 +4744,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank E"
+                "Exotic Weapons - Rank F"
             ]
         },
         {
@@ -4814,7 +4832,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -4902,7 +4920,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -5001,8 +5019,9 @@
                 "Power Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
-            ]
+                "Exotic Weapons - Rank B"
+            ],
+            "progression": true
         },
         {
             "name": "Ruinous Effigy",
@@ -5023,7 +5042,7 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -5089,7 +5108,7 @@
                 "Kinetic Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -5155,7 +5174,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -5177,8 +5196,9 @@
                 "Power Weapons",
                 "DPS Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
-            ]
+                "Exotic Weapons - Rank A"
+            ],
+            "progression": true
         },
         {
             "name": "Two-Tailed Fox",
@@ -5210,8 +5230,9 @@
                 "Energy Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
-            ]
+                "Exotic Weapons - Rank C"
+            ],
+            "progression": true
         },
         {
             "name": "Wish-Ender",
@@ -5221,7 +5242,7 @@
                 "Kinetic Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
+                "Exotic Weapons - Rank E"
             ]
         },
         {
@@ -5243,7 +5264,7 @@
                 "Power Weapons",
                 "Roam Weapons",
                 "Exotic Weapons",
-                "Exotic Weapons - Rank F"
+                "Exotic Weapons - Rank E"
             ]
         }
     ]
