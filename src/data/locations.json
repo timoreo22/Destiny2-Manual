@@ -3275,6 +3275,55 @@
             "region": "Equilibrium - Encounter 3"
         },
         {
+            "name": "Argos defeated (Pantheon)",
+            "category": [
+                "Pantheon - Encounters"
+            ],
+            "region": "Pantheon"
+        },
+        {
+            "name": "Warpriest defeated (Pantheon)",
+            "category": [
+                "Pantheon - Encounters"
+            ],
+            "region": "Pantheon"
+        },
+        {
+            "name": "Gahlran defeated (Pantheon)",
+            "category": [
+                "Pantheon - Encounters"
+            ],
+            "region": "Pantheon"
+        },
+        {
+            "name": "Consecrated Mind defeated (Pantheon)",
+            "category": [
+                "Pantheon - Encounters"
+            ],
+            "region": "Pantheon"
+        },
+        {
+            "name": "Calus defeated (Pantheon)",
+            "category": [
+                "Pantheon - Encounters"
+            ],
+            "region": "Pantheon"
+        },
+        {
+            "name": "Morgeth defeated (Pantheon)",
+            "category": [
+                "Pantheon - Encounters"
+            ],
+            "region": "Pantheon"
+        },
+        {
+            "name": "Insurrection Prime defeated (Pantheon)",
+            "category": [
+                "Pantheon - Encounters"
+            ],
+            "region": "Pantheon"
+        },
+        {
             "name": "Agraios defeated",
             "category": [
                 "Desert Perpetual - Encounters"
@@ -4400,6 +4449,16 @@
             "region": "Renegades",
             "place_item": [
                 "Cleared Campaign"
+            ]
+        },
+        {
+            "name": "Clear Pantheon",
+            "category": [
+                "Pantheon - Encounters"
+            ],
+            "region": "Pantheon",
+            "place_item": [
+                "Cleared Raid"
             ]
         },
         {

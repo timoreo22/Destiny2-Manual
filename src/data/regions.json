@@ -59,6 +59,10 @@
         "requires": "|Renegades Key|",
         "starting": true
     },
+    "Pantheon": {
+        "requires": "|Pantheon Key| AND |Cleared Raid:9| AND |Cleared Dungeon:11|",
+        "starting": true
+    },
     "Desert Perpetual": {
         "requires": "|Desert Perpetual Key| AND |Cleared Raid:9| AND |Cleared Dungeon:11|",
         "starting": true

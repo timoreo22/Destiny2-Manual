@@ -248,6 +248,13 @@
             "progression": true
         },
         {
+            "name": "Pantheon Key",
+            "category": [
+                "Raid Keys"
+            ],
+            "progression": true
+        },
+        {
             "name": "Desert Perpetual Key",
             "category": [
                 "Raid Keys"
@@ -322,7 +329,7 @@
             "category": [
                 "Raid Clears"
             ],
-            "count": 10,
+            "count": 11,
             "progression": true
         },
         {

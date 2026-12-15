@@ -110,7 +110,7 @@
             ],
             "range_start": 0,
             "default": 3,
-            "range_end": 10,
+            "range_end": 11,
             "group": "Game Options"
         },
         "campaign_clears_required_for_victory": {
