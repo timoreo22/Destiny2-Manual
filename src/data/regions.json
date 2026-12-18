@@ -68,10 +68,10 @@
         "starting": true
     },
     "Salvation's Edge": {
-        "requires": "|Salvation's Edge Key| AND |Cleared Raid:3| AND ((|Wolfsbane| OR |Sword / Adaptive|) AND (|Gjallarhorn| OR |@Weapons - Rocket Launcher|))"
+        "requires": "|Salvation's Edge Key| AND |Cleared Raid:3| AND ((|Wolfsbane| OR |Sword / Adaptive|) AND (|Gjallarhorn| OR |@Weapons - Rocket Launcher|)) AND |Truth|"
     },
     "Crota's End": {
-        "requires": "|Crota's End Key| AND |Cleared Raid:3| AND (|Banner of War| AND |Strand Unlock| AND |Titan Unlock| AND |Sword / Adaptive|)",
+        "requires": "|Crota's End Key| AND |Cleared Raid:3| AND (|Banner of War| AND |Strand Unlock| AND |Titan Unlock| AND |Sword / Adaptive| AND |Hierarchy of Needs|)",
         "starting": true
     },
     "Root of Nightmares": {
@@ -82,7 +82,7 @@
         "starting": true
     },
     "Vow of the Disciple": {
-        "requires": "|Vow of the Disciple Key| AND |Cleared Raid:3| AND ((|Shotgun / Pinpoint Slug| OR |Shotgun / Rapid-Fire Slug|) AND (|Divinity| OR |Sniper Rifle / Dynamic (140RPM)| OR |Sniper Rifle / Rapid-Fire| OR |Sniper Rifle / Adaptive| OR |Sniper Rifle / Aggressive|))"
+        "requires": "|Vow of the Disciple Key| AND (|Titan Unlock| OR |Warlock Unlock|) AND |Cleared Raid:3| AND ((|Shotgun / Pinpoint Slug| OR |Shotgun / Rapid-Fire Slug|) AND (|Divinity| OR |Sniper Rifle / Dynamic (140RPM)| OR |Sniper Rifle / Rapid-Fire| OR |Sniper Rifle / Adaptive| OR |Sniper Rifle / Aggressive|))"
     },
     "Vault of Glass": {
         "requires": "|Vault of Glass Key| AND |Cleared Raid:3| AND (|Legend of Acrius| AND |Titan Unlock| AND |Roaring Flames| AND |Synthoceps| AND |Solar Unlock|) OR (|Warlock Unlock| AND |Solar Unlock| AND |Winter's Guile|)",
