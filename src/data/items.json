@@ -2817,7 +2817,9 @@
             "category": [
                 "Exotic Armors",
                 "Exotic Armors - Rank S"
-            ]
+            ],
+            "useful": true,
+            "progression": true
         },
         {
             "name": "Briarbinds",
@@ -2988,7 +2990,8 @@
             "category": [
                 "Exotic Armors",
                 "Exotic Armors - Rank S"
-            ]
+            ],
+            "useful": true
         },
         {
             "name": "Fr0st-EE5",
@@ -3468,7 +3471,8 @@
             "category": [
                 "Exotic Armors",
                 "Exotic Armors - Rank S"
-            ]
+            ],
+            "useful": true
         },
         {
             "name": "Shinobu's Vow",
@@ -3662,7 +3666,7 @@
                 "Exotic Armors",
                 "Exotic Armors - Rank A"
             ],
-            "useful": true
+            "progression": true
         },
         {
             "name": "Wishful Ignorance",
