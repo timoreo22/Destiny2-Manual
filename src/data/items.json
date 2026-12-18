@@ -3874,7 +3874,8 @@
                 "DPS Weapons",
                 "Exotic Weapons",
                 "Exotic Weapons - Rank D"
-            ]
+            ],
+            "progression": true
         },
         {
             "name": "Lord of Wolves",
